@@ -1,0 +1,8 @@
+localtunnel.out.txt
+localtunnel.err.txt
+tools/
+assets/references/
+assets/cutouts/source/
+assets/cutouts/extracted/
+__pycache__/
+*.pyc
